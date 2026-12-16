@@ -25,6 +25,16 @@ Una máquina de escribir en el navegador para escribir libros, memorias y novela
 - Forma parte de **YOUNIVERSES Lab** y comparte dirección con las demás apps del Lab, así que también comparte el almacenamiento del navegador. Sus datos usan nombres propios (`tintatecla.…`) y entran en la copia de seguridad de https://youniverseslab.github.io/copia.
 - **Para retomarlo en otro chat:** lee también el `CONTEXTO.md` del repositorio privado `youniverseslab/projects` (cómo se trabaja en el Lab) y, al terminar, actualiza la ficha de Escribiendo mi historia en PROjects (estado y siguiente paso).
 
+## Sin dependencias y sin conexión
+
+Desde el 16/12/2026 no carga nada de fuera:
+
+- Las tipografías Courier Prime y EB Garamond están en `fuentes/` y se declaran en `css/fuentes.css`. Son los mismos archivos y las mismas declaraciones que servía Google Fonts, comprobados byte a byte en el navegador. Salen de los paquetes `@fontsource` de npm.
+- **Funciona sin conexión** con `sw.js`, que usa la caché `escribiendo-vN` y solo borra sus propias copias. Primero intenta la red, así que siempre se ve la última versión.
+  - Al instalarse guarda la página, los estilos, el código, las imágenes y las tipografías latinas. Las de otros alfabetos las guarda la primera vez que se usan.
+  - Sin conexión ignora el `?v=` de las direcciones.
+  - **Al añadir o renombrar un archivo, ponlo en la lista de `sw.js` y sube la versión.**
+
 ## Dónde se guardan los textos
 
 Cada persona escribe en **su propio navegador**: los textos se guardan en el `localStorage` de ese navegador y no se envían a ningún servidor. Por eso:

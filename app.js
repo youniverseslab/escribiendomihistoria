@@ -1155,3 +1155,8 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => renderMachine());
   if (firstVisit) { saveNow(); els.dlgHelp.showModal(); }
 })();
+
+// Funcionar sin conexión (solo en la web publicada y fuera de marcos).
+if ('serviceWorker' in navigator && location.protocol === 'https:' && window.self === window.top) {
+  addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
