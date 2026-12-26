@@ -15,6 +15,6 @@ Diario, novelas y listas en una máquina de escribir.<br>
 
 <div align="center">
 
-<sub>© 2026 [YOUNIVERSES Lab](https://youniverseslab.github.io) · Código [GPL-3.0](LICENSE) · [Créditos](CREDITOS.md)</sub>
+<sub>© 2026 [YOUNIVERSES Lab](https://youniverseslab.github.io) · Todos los derechos reservados · [Créditos](CREDITOS.md)</sub>
 
 </div>
